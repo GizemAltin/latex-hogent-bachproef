@@ -1,51 +1,49 @@
 %---------- Inleiding ---------------------------------------------------------
 
-% TODO: Is dit voorstel gebaseerd op een paper van Research Methods die je
-% vorig jaar hebt ingediend? Heb je daarbij eventueel samengewerkt met een
-% andere student?
-% Zo ja, haal dan de tekst hieronder uit commentaar en pas aan.
-
-%\paragraph{Opmerking}
-
-% Dit voorstel is gebaseerd op het onderzoeksvoorstel dat werd geschreven in het
-% kader van het vak Research Methods dat ik (vorig/dit) academiejaar heb
-% uitgewerkt (met medesturent VOORNAAM NAAM als mede-auteur).
-% 
-
 \section{Inleiding}%
 \label{sec:inleiding}
 
-Waarover zal je bachelorproef gaan? Introduceer het thema en zorg dat volgende zaken zeker duidelijk aanwezig zijn:
+Vandaag de dag worden er steeds meer (patch-)updates uitgebracht omdat AI wordt ingezet op een schadelijk manier om kwetsbaarheden te zoeken in systemen, ook in Drupal CMS. 
+Hierdoor wordt het moeilijk voor de bedrijven om hun systemen te onderhouden aangezien de medewerkers 
+wekelijks stand-by moeten staan terwijl de nieuwe updates van deze CMS-systemen worden uitgerold. 
+Dat kost veel tijd, zowel voor de medewerkers als voor de bedrijven. 
+
+Dropsolid is zo'n bedrijf. Zij gebruiken Drupal CMS om applicaties en websites voor klanten te bouwen. 
+Door de regelmatige patch-updates van Drupal is het onderhoud van die applicaties moeilijker geworden.
+Daarom is er in Dropsolid nu elke week een stand-by die plaatsvindt op woensdag om deze patch-updates toe te passen. 
+
+\subsection{Hoofdonderzoeksvraag}
+
+De centrale onderzoeksvraag luidt als volgt:
+
+\begin{quote}
+  \textit{Hoe kan een geautomatiseerde updatepijplijn worden ontworpen en geïmplementeerd om Drupal patch-updates veilig voor te bereiden, te testen en uit te voeren binnen het Dropsolid-platform?}
+\end{quote}
+
+\subsection{Deelonderzoeksvragen}
+
+Om de hoofdonderzoeksvraag te beantwoorden, worden de volgende deelonderzoeksvragen onderzocht.
 
 \begin{itemize}
-  \item kaderen thema
-  \item de doelgroep
-  \item de probleemstelling en (centrale) onderzoeksvraag
-  \item de onderzoeksdoelstelling
+    \item Waarom worden er steeds meer updates uitgebracht in een kortere periode?
+    \item Hoe kan de veiligheid en robuustheid bij het gebruik van AI verbeterd worden?
+    \item Hoeveel (patch-)updates brengt Drupal CMS jaarlijks uit?
+    \item Is het aantal updates in het voorbije jaar toegenomen ten opzichte van het jaar ervoor?
+    \item Welke bestaande infrastructuur of tools zijn beschikbaar om de geautomatiseerde updates te realiseren?
+    \item Wat moet er worden voorbereid om deze geautomatiseerde updates uit te voeren?
+    \item Wat kan er misgaan met deze geautomatiseerde updates en wat kan er dan gedaan worden als dit gebeurt?
 \end{itemize}
 
-Denk er aan: een typische bachelorproef is \textit{toegepast onderzoek}, wat betekent dat je start vanuit een concrete probleemsituatie in bedrijfscontext, een \textbf{casus}. Het is belangrijk om je onderwerp goed af te bakenen: je gaat voor die \textit{ene specifieke probleemsituatie} op zoek naar een goede oplossing, op basis van de huidige kennis in het vakgebied.
+\subsection{Doel van het onderzoek}
 
-De doelgroep moet ook concreet en duidelijk zijn, dus geen algemene of vaag gedefinieerde groepen zoals \emph{bedrijven}, \emph{developers}, \emph{Vlamingen}, enz. Je richt je in elk geval op it-professionals, een bachelorproef is geen populariserende tekst. Eén specifiek bedrijf (die te maken hebben met een concrete probleemsituatie) is dus beter dan \emph{bedrijven} in het algemeen.
-
-Formuleer duidelijk de onderzoeksvraag! De begeleiders lezen nog steeds te veel voorstellen waarin we geen onderzoeksvraag terugvinden.
-
-Schrijf ook iets over de doelstelling. Wat zie je als het concrete eindresultaat van je onderzoek, naast de uitgeschreven scriptie? Is het een proof-of-concept, een rapport met aanbevelingen, \ldots Met welk eindresultaat kan je je bachelorproef als een succes beschouwen?
+Het doel van dit onderzoek is het ontwikkelen van software die geautomatiseerde updates uitvoert op de relevante software van Dropsolid zodra Drupal een patch-update uitbrengt.
+Hierbij ligt de focus vooral op patch-updates. Later kan dit ook worden toegepast op minor-updates. 
+Als er problemen optreden, zoals tests die falen, moet de code automatisch worden bijgewerkt zodat de tests opnieuw slagen. 
 
 %---------- Stand van zaken ---------------------------------------------------
 
 \section{Literatuurstudie}%
 \label{sec:literatuurstudie}
-
-Hier beschrijf je de \emph{state-of-the-art} rondom je gekozen onderzoeksdomein, d.w.z.\ een inleidende, doorlopende tekst over het onderzoeksdomein van je bachelorproef. Je steunt daarbij heel sterk op de professionele \emph{vakliteratuur}, en niet zozeer op populariserende teksten voor een breed publiek. Wat is de huidige stand van zaken in dit domein, en wat zijn nog eventuele open vragen (die misschien de aanleiding waren tot je onderzoeksvraag!)?
-
-Je mag de titel van deze sectie ook aanpassen (literatuurstudie, stand van zaken, enz.). Zijn er al gelijkaardige onderzoeken gevoerd? Wat concluderen ze? Wat is het verschil met jouw onderzoek?
-
-Verwijs bij elke introductie van een term of bewering over het domein naar de vakliteratuur, bijvoorbeeld~\autocite{Hykes2013}! Denk zeker goed na welke werken je refereert en waarom.
-
-Draag zorg voor correcte literatuurverwijzingen! Een bronvermelding hoort thuis \emph{binnen} de zin waar je je op die bron baseert, dus niet er buiten! Maak meteen een verwijzing als je gebruik maakt van een bron. Doe dit dus \emph{niet} aan het einde van een lange paragraaf. Baseer nooit teveel aansluitende tekst op eenzelfde bron.
-
-Als je informatie over bronnen verzamelt in JabRef, zorg er dan voor dat alle nodige info aanwezig is om de bron terug te vinden (zoals uitvoerig besproken in de lessen Research Methods).
 
 % Voor literatuurverwijzingen zijn er twee belangrijke commando's:
 % \autocite{KEY} => (Auteur, jaartal) Gebruik dit als de naam van de auteur
@@ -53,32 +51,171 @@ Als je informatie over bronnen verzamelt in JabRef, zorg er dan voor dat alle no
 % \textcite{KEY} => Auteur (jaartal)  Gebruik dit als de auteursnaam wel een
 %   functie heeft in de zin (bv. ``Uit onderzoek door Doll & Hill (1954) bleek
 %   ...'')
+\subsection{Waarom worden er steeds meer updates uitgebracht in een kortere periode?}
 
-Je mag deze sectie nog verder onderverdelen in subsecties als dit de structuur van de tekst kan verduidelijken.
+Het mensgericht en handmatig onderhouden en verbeteren van code kent een aantal centrale moeilijkheden, 
+onder andere complexiteit, schaalbaarheid en snelheid \autocite{MalkawiAlhajj2026}. Dit zijn de drie domeinen 
+waar de meeste problemen ontstaan. De tijd die nodig is om een kwetsbaarheid te vinden en dan ook effectief een 
+oplossing hiervoor te vinden blijft toenemen, waardoor systemen soms wekenlang kwetsbaar blijven \autocite{MalkawiAlhajj2026}. 
+
+Artificiële intelligentie kan deze moelijkheden helpen oplossen door data-driven besluitvorming en voorspellende 
+vermogens te integreren in release-cycles \autocite{Mishra2025}. Deep Learning en Machine Learning kunnen grote en complexe 
+datasets analyseren. Dit levert twee kerngebieden op: het zoeken van kwetsbaarheden en het beperken ervan door het toepassen 
+van patches \autocite{MalkawiAlhajj2026}. Hierdoor kunnen kwetsbaarheden sneller worden opgespoord en verholpen en stijgt 
+het aantal releases in een kortere periode \autocite{Mishra2025}.
+
+\subsection{Hoe kan de veiligheid en robuustheid bij het gebruik van AI verbeterd worden?}
+
+Er zijn een aantal verdedigingstechnieken die gebruikt kunnen worden om dit te realiseren. Deze zijn opgedeeld in drie categorieën: 
+Eerst ligt de focus op het voorkomen van door AI gegenereerde schadelijke outputs door een beperking te leggen op input- en outputniveau. 
+Ten tweede worden de interne mechanismen van LLM's aangepast. Tot slot worden de sterke punten van de verdedigingsstrategieën gecombineerd om een meer omvattend beschermingskader te bieden \autocite{JaffalEtAl2025}. 
+
+In deze drie categorieën bevinden zich de volgende verdedigingstechnieken: 
+\begin{itemize}
+  \item \textit{Red Team Defenses}: een techniek die realistische aanvalsscenario's simuleert om de kwetsbaarheden van een LLM te vinden. 
+  \item \textit{Content Filtering}: identificeert schadelijke invoer en uitvoer en houdt deze in realtime tegen. 
+  \item \textit{Safety Fine-Tuning}: biedt flexibiliteit en aanpasbaarheid doordat LLM's vooraf worden getraind op specifieke taken. 
+  \item \textit{Model Merging}: combineert meerdere modellen \autocite{JaffalEtAl2025}. 
+\end{itemize}
+
+\subsection{Hoeveel (patch-)updates heeft Drupal CMS het voorbije jaar uitgebracht?}
+
+Omdat Drupal meerdere versies tegelijk ondersteunt, worden de updates eerst per major-versie bekeken. Enkel updates die beginnen vanaf x.0.0 worden in rekening gebracht (met x het nummer van de major-versie). 
+
+Voor Drupal 10.x.x zijn er in de periode tussen 11 december 2025 en 11 december 2026 29 updates uitgebracht en voor Drupal 11.x.x zijn dat er 44. 
+Voor Drupal 12.x.x is er één update uitgebracht, namelijk 12.0.0, waarbij er nog geen patch- of minor-updates zijn \autocite{DrupalAssociation}. 
+
+Om dit in perspectief te plaatsen: voor versie 10 komt dit neer op gemiddeld één update om de 12,6 dagen en voor versie 11 is dit gemiddeld één update om de 8,3 dagen. 
+Als er nu gekeken wordt in de periode tussen 11 juni 2026 en 11 december 2026 voor versie 11, dan brengt Drupal in totaal 28 updates uit \autocite{DrupalAssociation}, wat neerkomt op gemiddeld één update om de 6,5 dagen. 
+Als een bedrijf dus versie 11 gebruikt moet er dus een stand-by zijn ongeveer om de zeven dagen om up-to-date te blijven. 
+
+\subsection{Is het aantal updates in het voorbije jaar toegenomen ten opzichte van het jaar ervoor?}
+
+Om dit in kaart te brengen geeft tabel \ref{tab:updates-per-jaar} het aantal updates weer per periode per major-versie, aangezien Drupal 12 nog geen patch- of minor-updates heeft gaan dit niet gebruikt worden in deze berekening. 
+
+\begin{table}[htbp]
+  \centering
+  \begin{tabular}{p{1cm} p{3cm} p{3cm}}
+    \toprule
+    \textbf{Versie} & \textbf{11/12/2025-11/12/2026} & \textbf{11/12/2024-11/12/2025}\\
+    \midrule
+    10 & 29 & 23 \\
+    11 & 44 & 25 \\
+    \bottomrule
+  \end{tabular}
+  \caption{Aantal Drupal-updates per major-versie per jaar voor de voorbije twee jaar volgens \textcite{DrupalAssociation}}
+  \label{tab:updates-per-jaar}
+\end{table}
+
+Volgens tabel \ref{tab:updates-per-jaar} heeft Drupal in het jaar 2024-2025 respectievelijk 23 en 25 updates uitgebracht voor versie 10 en 11. 
+Voor versie 10 is dit een stijging van 26\% vergeleken met het jaar ervoor. Voor versie 11 is dit een stijging van 76\%. 
+Het aantal updates van dezelfde versie is dus gestegen vergeleken met het jaar ervoor.
+
+\subsection{Welke bestaande infrastructuur of tools zijn beschikbaar om de geautomatiseerde updates te realiseren?}
+
+Om deze geautomatiseerde updates veilig voor te bereiden, te testen en uit te voeren, is er nood aan bestaande infrastructuur en tools.
+Voor het continu bouwen, deployen en testen van deze updates zijn er een paar tools die kunnen helpen bij de CI/CD-pipeline. Dit zijn tools zoals GitHub Actions, Jenkins, Kubernetes (voor het uitrollen van de applicatie) en AWS/Azure Cloud. 
+De continue integratie en levering van deze pipeline laat ontwikkelaars hun code continu uitbrengen waarbij er dan automatisch gedetecteerd wordt wanneer er fouten in de code zitten, wat de uitrol van patch-updates ondersteunt \autocite{Chintale2023}. 
+
+De evolutie naar een geautomatiseerd process is ingedeeld in 2 fasen: het behouden van rolscheiding en de huidige deploymentmodus en de overstap naar een containerimplementatie. 
+Hierbij kan er gebruik gemaakt worden van de volgende tools: GitLab, RH Quay en het gebruik van GitOps geïmplementeerd door Red Hat ACM \autocite{BenettiMazzini2025}. 
+
+\subsection{Wat moet er worden voorbereid om deze geautomatiseerde updates uit te voeren?}
+
+Om deze geautomatiseerde updates uit te voeren zijn er een aantal dingen die voorbereid en klaar moeten staan voor het uitvoeren ervan. 
+Eerst moeten er end-to-end-integratietests en geautomatiseerde browsersimulaties uitgevoerd worden en slagen, om deze beveiligings- en feature-updates zonder downtime te kunnen uitrollennaar alle Dropsolid-websites. 
+
+Er moeten ook tests in de CI/CD-pipeline worden uitgevoerd en slagen vóór het uitbrengen van de update. 
+Daarnaast moeten sommige Dropsolid-websites worden aangemaakt en gerepliceerd in de stagingomgeving, om alle functionaliteiten uit te testen en om te kijken of alles werkt en eruitziet zoals het hoort \autocite{VineetReddyEtAl2024}. 
+
+\subsection{Wat kan er misgaan met deze geautomatiseerde updates en wat kan er dan gedaan worden als dit gebeurt?}
+
+Tijdens het uitvoeren van deze geautomatiseerde updates kunnen er verschillende dingen misgaan, waaronder problemen met de validatie van de patches en obstakels bij het gebruik van dynamische talen zoals PHP. 
+Het automatiseren van updates betekent dus niet dat er geen nieuwe fouten kunnen worden geintroduceerd \autocite{WangMeng2026}. 
+
+Er zijn nog een aantal maatregelen die genomen kunnen worden om deze fouten te herstellen: 
+
+\begin{itemize}
+  \item Herstelmechanismen: retroactieve patches, patchgebaseerde audits, gedistribueerde reparatie en geautomatiseerde UI-herhaling. 
+  \item Rollback en redo: terugkeren naar de versie van vlak vóór de update en de update opnieuw uitvoeren \autocite{Chandra2013}. 
+\end{itemize}
+
 
 %---------- Methodologie ------------------------------------------------------
 \section{Methodologie}%
 \label{sec:methodologie}
 
-Hier beschrijf je hoe je van plan bent het onderzoek te voeren. Welke onderzoekstechniek ga je toepassen om elk van je onderzoeksvragen te beantwoorden? Gebruik je hiervoor literatuurstudie, interviews met belanghebbenden (bv.~voor requirements-analyse), experimenten, simulaties, vergelijkende studie, risico-analyse, PoC, \ldots?
+De onderzoeksaanpak wordt opgedeeld in vijf fasen, zowel voor het probleemdomein als het oplossingsdomein.
 
-Valt je onderwerp onder één van de typische soorten bachelorproeven die besproken zijn in de lessen Research Methods (bv.\ vergelijkende studie of risico-analyse)? Zorg er dan ook voor dat we duidelijk de verschillende stappen terug vinden die we verwachten in dit soort onderzoek!
+\begin{enumerate}
+  \item Literatuurstudie en documentanalyse
+  \item Analyse van bestaande tools
+  \item Selectie van de tools
+  \item Uitwerken van de oplossing
+  \item Documentatie van de uitwerking
+\end{enumerate}
 
-Vermijd onderzoekstechnieken die geen objectieve, meetbare resultaten kunnen opleveren. Enquêtes, bijvoorbeeld, zijn voor een bachelorproef informatica meestal \textbf{niet geschikt}. De antwoorden zijn eerder meningen dan feiten en in de praktijk blijkt het ook bijzonder moeilijk om voldoende respondenten te vinden. Studenten die een enquête willen voeren, hebben meestal ook geen goede definitie van de populatie, waardoor ook niet kan aangetoond worden dat eventuele resultaten representatief zijn.
+\subsection{Fase 1: Literatuurstudie en documentanalyse}
 
-Uit dit onderdeel moet duidelijk naar voor komen dat je bachelorproef ook technisch voldoen\-de diepgang zal bevatten. Het zou niet kloppen als een bachelorproef informatica ook door bv.\ een student marketing zou kunnen uitgevoerd worden.
+Voor het probleemdomein wordt een grondige literatuurstudie en documentanalyse uitgevoerd. 
+Hierbij wordt er gekeken naar de deelvragen van het probleemdomein waaronder het aantal patch-updates dat Drupal uitbrengt, waarom dit aantal stijgt en hoe AI robuustheid en veiligheid kan verbeteren. 
 
-Je beschrijft ook al welke tools (hardware, software, diensten, \ldots) je denkt hiervoor te gebruiken of te ontwikkelen.
+\subsection{Fase 2: Analyse van bestaande tools}
 
-Probeer ook een tijdschatting te maken. Hoe lang zal je met elke fase van je onderzoek bezig zijn en wat zijn de concrete \emph{deliverables} in elke fase?
+In de tweede fase wordt er een analyse uitgevoerd van alle bestaande en beschikbare tools en infrastructuur om deze geautomatiseerde updates uit te voeren voor de patch-updates van Drupal. 
+Hierbij wordt er gekeken naar hoe beschikbaar deze tools zijn, hoe duur deze zijn, hoeveel onderhoud er nodig zal zijn en hoeveel dit kost voor Dropsolid. 
+Daarbij wordt er rekening gehouden met de tools die Dropsolid gebruikt, zodat deze eventueel hergebruikt kunen worden. 
 
+\subsection{Fase 3: Selectie van de tools}
+
+In de derde fase wordt er een vergelijkende analyse uitgevoerd en dan een selectie gedaan op basis van deze analyse. 
+Bij deze selectie wordt er gekeken naar de volgende criteria: kost, beschikbaarheid, onderhoud, integratie met Dropsolid-tools, veiligheid en schaalbaarheid. 
+
+\subsection{Fase 4: Uitwerken van de oplossing}
+
+In deze fase worden de geselecteerde tools van fase 3 dan gebruikt om de updates effectief te automatiseren. Hierbij ligt de focus op de patch-updates van Drupal. 
+In deze uitwerking wordt er dan gekeken naar het detecteren van nieuwe releases, het voorbereiden van deze updates, het testen (integratietests en browsersimulaties), het uitrollen in een stagingomgeving, het gecontroleerd uitrollen en eventueel een rollback. 
+
+\subsection{Fase 5: Documentatie van de uitwerking}
+
+In deze laatste fase wordt de uitwerking grondig gedocumenteerd. Hierbij wordt gedocumenteerd hoe alles werkt, welke tools er gebruikt zijn, hoe de flow van de tests en dergelijke werken enzovoort.
+
+\subsection{Visualisatie van de onderzoeksaanpak}
+
+Figuur~\ref{fig:gantt} geeft een overzicht van de voorgestelde fasen en hun ingeschatte timing.
+
+\begin{figure}[h]
+  \centering
+  \begin{ganttchart}[
+    hgrid,
+    vgrid,
+    x unit=0.55cm,
+    y unit chart=0.6cm,
+    bar/.style={fill=hogent-blue},
+    title label font=\tiny,
+    bar label font=\tiny,
+    group label font=\tiny\bfseries,
+    milestone label font=\tiny
+  ]{1}{12}
+    \gantttitle{Weken}{12} \\
+    \gantttitlelist{1,...,12}{1} \\
+    \ganttbar{Fase 1: Literatuurstudie}{1}{2} \\
+    \ganttbar{Fase 2: Analyse tools}{1}{2} \\
+    \ganttbar{Fase 3: Selectie tools}{3}{4} \\
+    \ganttbar{Fase 4: Uitwerking}{5}{10} \\
+    \ganttbar{Fase 5: Documentatie}{11}{12}
+  \end{ganttchart}
+  \caption{Gantt-diagram van de onderzoeksaanpak}
+  \label{fig:gantt}
+\end{figure}
+%% -----------------------------------------------------------------------------
 %---------- Verwachte resultaten ----------------------------------------------
-\section{Verwacht resultaat, conclusie}%
+\section{Verwacht resultaat en conclusie}%
 \label{sec:verwachte_resultaten}
 
-Hier beschrijf je welke resultaten je verwacht. Als je metingen en simulaties uitvoert, kan je hier al mock-ups maken van de grafieken samen met de verwachte conclusies. Benoem zeker al je assen en de onderdelen van de grafiek die je gaat gebruiken. Dit zorgt ervoor dat je concreet weet welk soort data je moet verzamelen en hoe je die moet meten.
+Het verwachte resultaat is dat Dropsolid minder vaak wekelijks stand-by moet staan op woensdag en
+dat dit dan gebeurt op een manier waarop er zo weinig mogelijk downtime is van de Dropsolid-websites.
+De verwachting is ook dat de hoofdonderzoeksvraag wordt beantwoord met een werkende updatepijplijn. 
 
-Wat heeft de doelgroep van je onderzoek aan het resultaat? Op welke manier zorgt jouw bachelorproef voor een meerwaarde?
-
-Hier beschrijf je wat je verwacht uit je onderzoek, met de motivatie waarom. Het is \textbf{niet} erg indien uit je onderzoek andere resultaten en conclusies vloeien dan dat je hier beschrijft: het is dan juist interessant om te onderzoeken waarom jouw hypothesen niet overeenkomen met de resultaten.
-
+Als de resultaten van deze bachelorproef positief zijn, kan Dropsolid ook onderzoeken of geautomatiseerde updates
+kunnen worden uitgevoerd voor de minor-updates van Drupal, wat veel tijd zal besparen voor Dropsolid en zijn medewerkers.

@@ -1,0 +1,58 @@
+%==============================================================================
+% Sjabloon onderzoeksvoorstel bachproef
+%==============================================================================
+% Gebaseerd op document class `hogent-article'
+% zie <https://github.com/HoGentTIN/latex-hogent-article>
+
+% Voor een voorstel in het Engels: voeg de documentclass-optie [english] toe.
+% Let op: kan enkel na toestemming van de bachelorproefcoördinator!
+\documentclass{hogent-article}
+\usepackage{pgfgantt}
+
+% Invoegen bibliografiebestand
+\addbibresource{voorstel.bib}
+
+% Informatie over de opleiding, het vak en soort opdracht
+\studyprogramme{Professionele bachelor toegepaste informatica}
+\course{Bachelorproef}
+\assignmenttype{Onderzoeksvoorstel}
+
+\academicyear{2026-2027}
+
+% TODO: Werktitel
+\title{Een geautomatiseerde updatepijplijn ontwerpen en implementeren om Drupal patch-updates veilig voor te bereiden, te testen en uit te voeren binnen het Dropsolid-platform}
+
+% TODO: Studentnaam en emailadres invullen
+\author{Gizem Altin}
+\email{gizem.altin@student.hogent.be}
+
+% TODO: Geef de co-promotor op
+% \supervisor[Co-promotor]{S. Beekman (Synalco, \href{mailto:sigrid.beekman@synalco.be}{sigrid.beekman@synalco.be})}
+\supervisor[Co-promotor]{/}
+
+\projectrepo{https://github.com/GizemAltin/latex-hogent-bachproef}
+
+\specialisation{Mobile \& Enterprise development}
+\keywords{Dropsolid, Drupal, patch-update}
+
+\begin{document}
+
+\begin{abstract}
+
+Het aantal patch-updates voor CMS-systemen zoals Drupal neemt geleidelijk toe, onder meer doordat AI steeds vaker wordt ingezet om kwetsbaarheden op te sporen waardoor bedrijven zoals Dropsolid deze updates met wekelijkse stand-by's moeten uitrollen.
+Dit voorstel onderzoekt hoe een geautomatiseerde updatepijplijn kan worden ontworpen en geïmplementeerd om Drupal patch-updates veilig voor te bereiden, te testen en uit te voeren binnen het Dropsolid-platform. Dit wordt gedaan aan de hand van een literatuurstudie 
+en documentanalyse voor het probleemdomein. Voor het oplossingsdomein wordt eerst onderzocht welke tools er beschikbaar zijn, waarna op basis van een vergelijkende analyse een selectie wordt gemaakt en deze tools worden gebruikt in de uitwerking. 
+Tot slot wordt de uitwerking gedocumenteerd. Er wordt verwacht dat er minder vaak wekelijks stand-by moet staan door Dropsolid om deze updates uit te rollen en dat de hoofdonderzoeksvraag wordt beantwoord met een werkende pipeline. 
+Indien de hoofdonderzoeksvraag wordt bevestigd, kan Dropsolid verder onderzoeken of geautomatiseerde updates mogelijk zijn voor minor-updates van Drupal, wat veel tijd kan besparen. 
+
+\end{abstract}
+
+\tableofcontents
+
+% De hoofdtekst van het voorstel zit in een apart bestand, zodat het makkelijk
+% kan opgenomen worden in de bijlagen van de bachelorproef zelf.
+\input{voorstel-inhoud}
+
+\printbibliography[heading=bibintoc]
+
+\end{document}
